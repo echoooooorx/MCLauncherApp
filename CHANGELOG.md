@@ -4,6 +4,28 @@
 
 All notable changes are documented here. From v6.20 on: any change to release binaries requires a version bump, an entry in this file, and SHA256 checksums in the release notes — no more silent asset replacement under the same tag.
 
+## [v6.22.8] - 2026-12-17
+
+### 新增 / Added
+
+- **浅色主题**：`config.json` 新增 `Theme` 设置（`"dark"` 为默认，`"light"` 为浅色），下次打开启动器时生效。浅色配色采用浅灰画布、白色卡片与深色文字，主按钮与状态色在深浅两套主题下均保持可读对比度。
+  Light theme: a new `Theme` setting in `config.json` (`"dark"` by default, `"light"` for light), applied on the next launch. The light palette uses a pale grey canvas, white cards and dark text, with the primary button and status colours kept at readable contrast in both themes.
+
+- **界面配色与圆角更新**：深色主题底色、卡片、边框与状态色统一为一套新的设计色标，卡片与按钮圆角同步加大；布局与既有长语言自适应排版不变。
+  Refreshed colours and corner radii: the dark theme's background, cards, borders and status colours now follow one updated design palette, with larger card and button radii; layout and the existing long-language adaptive sizing are unchanged.
+
+### 修复 / Fixed
+
+- **公网地址提示文字上下显示不全**：地址框与搜索框的占位提示改为在框内垂直居中绘制，行高超过框高时自动缩小字号，长提示不再被上下切掉。
+  Public-address hint text clipped at the top and bottom: placeholders in the address and search boxes are now drawn vertically centred, shrinking the font when the line height exceeds the box, so long hints are no longer cut off.
+
+- **服务器探活接管**：打开启动器或点击启动前先探活；服务器已在运行时显示为运行中并接管，不再重复启动第二个服务端进程，接管的服务器可通过控制台信号优雅停服。此修复此前仅在本地 v6.22.7 中提供，现随本版一并发布。
+  Server probe and adoption: the launcher now checks for an already-running server before starting; when one is found it is shown as running and adopted instead of spawning a duplicate, and an adopted server can be stopped gracefully through a console signal. This fix previously shipped only in the local v6.22.7 build and is included here.
+
+### 附件 / Assets
+
+- `MCLauncherApp.exe` SHA256: `9B63742C87A0FFBD30283C81C7171E1414689157B4C0F017D52D0E59A1249162`
+
 ## [v6.22.6] - 2026-11-19
 
 ### 新增 / Added

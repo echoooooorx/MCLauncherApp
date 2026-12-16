@@ -7,6 +7,7 @@ using System.IO;
 using System.Text;
 using System.Text.RegularExpressions;
 using System.IO.Compression;
+using System.Management;
 using System.Net;
 using System.Security.Cryptography;
 using System.Threading;
@@ -111,7 +112,7 @@ namespace MinecraftLauncher
         public const string ValidateSettingsMarkInvalid6 = "The frpc.exe path does not exist. Check it.";
         public const string ValidateSettingsMarkInvalid7 = "In frpc mode, the tunnel ID cannot be empty.";
         public const string ValidateSettingsMarkInvalid8 = "The PCL2 path does not exist. Check it.";
-        public const string TitleText = "Minecraft Multiplayer Helper v6.22.6";
+        public const string TitleText = "Minecraft Multiplayer Helper v6.22.8";
         public const string SubText = "Dual tunnel · Game + Voice";
         public const string ServerText = "Server: Not running";
         public const string TunnelText = "SakuraFrp tunnel: Not running";
@@ -537,7 +538,7 @@ namespace MinecraftLauncher
         public const string ValidateSettingsMarkInvalid6 = "frpc.exe 路径不存在，请检查。";
         public const string ValidateSettingsMarkInvalid7 = "frpc 模式下隧道 ID 不能为空。";
         public const string ValidateSettingsMarkInvalid8 = "PCL2 路径不存在，请检查。";
-        public const string TitleText = "Minecraft 联机助手 v6.22.6";
+        public const string TitleText = "Minecraft 联机助手 v6.22.8";
         public const string SubText = "双隧道版 · 游戏 + 语音";
         public const string ServerText = "服务端：未启动";
         public const string TunnelText = "SakuraFrp 隧道：未启动";
@@ -963,7 +964,7 @@ namespace MinecraftLauncher
         public const string ValidateSettingsMarkInvalid6 = "frpc.exe 路徑不存在，請檢查。";
         public const string ValidateSettingsMarkInvalid7 = "frpc 模式下隧道 ID 不能為空。";
         public const string ValidateSettingsMarkInvalid8 = "PCL2 路徑不存在，請檢查。";
-        public const string TitleText = "Minecraft 多人連線助手 v6.22.6";
+        public const string TitleText = "Minecraft 多人連線助手 v6.22.8";
         public const string SubText = "雙隧道版 · 遊戲 + 語音";
         public const string ServerText = "伺服器：未啟動";
         public const string TunnelText = "SakuraFrp 隧道：未啟動";
@@ -1389,7 +1390,7 @@ namespace MinecraftLauncher
         public const string ValidateSettingsMarkInvalid6 = "frpc.exe のパスが存在しません。確認してください。";
         public const string ValidateSettingsMarkInvalid7 = "frpc モードではトンネル ID は空にできません。";
         public const string ValidateSettingsMarkInvalid8 = "PCL2 のパスが存在しません。確認してください。";
-        public const string TitleText = "Minecraft マルチプレイヘルパー v6.22.6";
+        public const string TitleText = "Minecraft マルチプレイヘルパー v6.22.8";
         public const string SubText = "デュアルトンネル · ゲーム + 音声";
         public const string ServerText = "サーバー：停止中";
         public const string TunnelText = "SakuraFrp トンネル：停止中";
@@ -1815,7 +1816,7 @@ namespace MinecraftLauncher
         public const string ValidateSettingsMarkInvalid6 = "frpc.exe 경로가 존재하지 않습니다. 확인하세요.";
         public const string ValidateSettingsMarkInvalid7 = "frpc 모드에서는 터널 ID를 비워 둘 수 없습니다.";
         public const string ValidateSettingsMarkInvalid8 = "PCL2 경로가 존재하지 않습니다. 확인하세요.";
-        public const string TitleText = "Minecraft 멀티플레이 도우미 v6.22.6";
+        public const string TitleText = "Minecraft 멀티플레이 도우미 v6.22.8";
         public const string SubText = "듀얼 터널 · 게임 + 음성";
         public const string ServerText = "서버: 실행 중 아님";
         public const string TunnelText = "SakuraFrp 터널: 실행 중 아님";
@@ -2241,7 +2242,7 @@ namespace MinecraftLauncher
         public const string ValidateSettingsMarkInvalid6 = "La ruta de frpc.exe no existe. Revísala.";
         public const string ValidateSettingsMarkInvalid7 = "En modo frpc, el ID del túnel no puede estar vacío.";
         public const string ValidateSettingsMarkInvalid8 = "La ruta de PCL2 no existe. Revísala.";
-        public const string TitleText = "Asistente multijugador de Minecraft v6.22.6";
+        public const string TitleText = "Asistente multijugador de Minecraft v6.22.8";
         public const string SubText = "Túnel doble · Juego + Voz";
         public const string ServerText = "Servidor: detenido";
         public const string TunnelText = "Túnel SakuraFrp: detenido";
@@ -2667,7 +2668,7 @@ namespace MinecraftLauncher
         public const string ValidateSettingsMarkInvalid6 = "O caminho do frpc.exe não existe. Verifica-o.";
         public const string ValidateSettingsMarkInvalid7 = "No modo frpc, o ID do túnel não pode estar vazio.";
         public const string ValidateSettingsMarkInvalid8 = "O caminho do PCL2 não existe. Verifica-o.";
-        public const string TitleText = "Assistente multijogador do Minecraft v6.22.6";
+        public const string TitleText = "Assistente multijogador do Minecraft v6.22.8";
         public const string SubText = "Túnel duplo · Jogo + Voz";
         public const string ServerText = "Servidor: parado";
         public const string TunnelText = "Túnel SakuraFrp: parado";
@@ -3093,7 +3094,7 @@ namespace MinecraftLauncher
         public const string ValidateSettingsMarkInvalid6 = "Путь к frpc.exe не существует. Проверьте его.";
         public const string ValidateSettingsMarkInvalid7 = "В режиме frpc ID туннеля не может быть пустым.";
         public const string ValidateSettingsMarkInvalid8 = "Путь к PCL2 не существует. Проверьте его.";
-        public const string TitleText = "Помощник для сетевой игры Minecraft v6.22.6";
+        public const string TitleText = "Помощник для сетевой игры Minecraft v6.22.8";
         public const string SubText = "Двойной туннель · Игра + Голос";
         public const string ServerText = "Сервер: остановлен";
         public const string TunnelText = "Туннель SakuraFrp: остановлен";
@@ -3519,7 +3520,7 @@ namespace MinecraftLauncher
         public const string ValidateSettingsMarkInvalid6 = "Der Pfad zu frpc.exe existiert nicht. Prüfe ihn.";
         public const string ValidateSettingsMarkInvalid7 = "Im frpc-Modus darf die Tunnel-ID nicht leer sein.";
         public const string ValidateSettingsMarkInvalid8 = "Der PCL2-Pfad existiert nicht. Prüfe ihn.";
-        public const string TitleText = "Minecraft Mehrspieler-Helfer v6.22.6";
+        public const string TitleText = "Minecraft Mehrspieler-Helfer v6.22.8";
         public const string SubText = "Doppeltunnel · Spiel + Sprache";
         public const string ServerText = "Server: Gestoppt";
         public const string TunnelText = "SakuraFrp Tunnel: Gestoppt";
@@ -3945,7 +3946,7 @@ namespace MinecraftLauncher
         public const string ValidateSettingsMarkInvalid6 = "Le chemin de frpc.exe n'existe pas. Vérifie-le.";
         public const string ValidateSettingsMarkInvalid7 = "En mode frpc, l'ID du tunnel ne peut pas être vide.";
         public const string ValidateSettingsMarkInvalid8 = "Le chemin de PCL2 n'existe pas. Vérifie-le.";
-        public const string TitleText = "Assistant multijoueur Minecraft v6.22.6";
+        public const string TitleText = "Assistant multijoueur Minecraft v6.22.8";
         public const string SubText = "Double tunnel · Jeu + Voix";
         public const string ServerText = "Serveur : arrêté";
         public const string TunnelText = "Tunnel SakuraFrp : arrêté";
@@ -4785,6 +4786,7 @@ namespace MinecraftLauncher
             try
             {
                 Config cfg = Config.Load();
+                Pal.ApplyTheme(cfg.Theme == "light");
                 if (Lang.IsKnown(cfg.Language)) { Lang.Code = cfg.Language; return; }
                 string code;
                 using (var picker = new LangPickerForm())
@@ -4867,7 +4869,7 @@ namespace MinecraftLauncher
             _list.SetBounds(36, 96, 448, 380);
             _list.Font = new Font("Microsoft YaHei UI", 14f);
             _list.BackColor = Pal.Surface;
-            _list.ForeColor = Color.White;
+            _list.ForeColor = Pal.OnSurface;
             _list.BorderStyle = BorderStyle.FixedSingle;
             _list.IntegralHeight = false;
             _list.SelectedIndex = Lang.IndexOf(ChosenCode);
@@ -4880,7 +4882,7 @@ namespace MinecraftLauncher
             btnOk.Font = new Font("Microsoft YaHei UI", 14f);
             btnOk.FlatStyle = FlatStyle.Flat;
             btnOk.BackColor = Pal.Surface;
-            btnOk.ForeColor = Color.White;
+            btnOk.ForeColor = Pal.OnSurface;
             btnOk.Click += (s, e) => Confirm();
             Controls.Add(btnOk);
             AcceptButton = btnOk;
@@ -4914,7 +4916,7 @@ namespace MinecraftLauncher
         public int BackupKeep = 10;
         public bool BackupOnStart = false;
         public bool AutoRestart = true;
-        public bool AutoStartServer = false; // v6.22.6: start server + tunnels automatically when the launcher opens
+        public bool AutoStartServer = false; // v6.22.7: start server + tunnels automatically when the launcher opens
         public bool DailyBackup = false;
         public string DailyBackupTime = "03:00";
         public bool TimedCmdEnabled = false;
@@ -4924,6 +4926,7 @@ namespace MinecraftLauncher
         public string LastTimedCmd = "";
         public int LastTab = 0; // v6.13: remembered log tab
         public string Language = ""; // v6.22: "" = never chosen; otherwise a code from Lang.Codes
+        public string Theme = "dark"; // "dark" (default) or "light"
 
         public static string FilePath
         {
@@ -4984,6 +4987,7 @@ namespace MinecraftLauncher
                     if (d.ContainsKey("LastTimedCmd")) c.LastTimedCmd = d["LastTimedCmd"];
                     if (d.ContainsKey("LastTab")) { int lt; if (int.TryParse(d["LastTab"], out lt) && lt >= 0 && lt <= 3) c.LastTab = lt; }
                     if (d.ContainsKey("Language")) c.Language = d["Language"];
+                    if (d.ContainsKey("Theme")) c.Theme = d["Theme"];
                 }
             }
             catch { }
@@ -5021,6 +5025,7 @@ namespace MinecraftLauncher
             sb.Append("\"LastTab\":\"" + LastTab + "\",");
             sb.Append("\"Language\":\"" + JsonEsc(Language) + "\",");
             sb.Append("\"AutoStartServer\":\"" + (AutoStartServer ? "true" : "false") + "\",");
+            sb.Append("\"Theme\":\"" + JsonEsc(Theme) + "\",");
             sb.Append("\"LastTimedCmd\":\"" + JsonEsc(LastTimedCmd) + "\"");
             sb.Append("}");
             // v6.10: write to a temp file, then swap atomically, keeping the
@@ -5101,7 +5106,7 @@ namespace MinecraftLauncher
             _yes = new RoundButton();
             _yes.Primary = true;
             _yes.Text = Txt.YesText;
-            _yes.BackColor = Pal.Green;
+            _yes.BackColor = Pal.PrimaryFill;
             _yes.ForeColor = Color.White;
             _yes.BackdropColor = Pal.Bg;
             int yesX = Math.Max(20, (_baseW - (yesW + noW + 16)) / 2);
@@ -5111,7 +5116,7 @@ namespace MinecraftLauncher
             _no = new RoundButton();
             _no.Text = Txt.NoText;
             _no.BackColor = Pal.Surface;
-            _no.ForeColor = Color.White;
+            _no.ForeColor = Pal.OnSurface;
             _no.BackdropColor = Pal.Bg;
             _no.SetBounds(yesX + yesW + 16, 95, noW, 34);
             _no.Click += (s, e) => { DialogResult = DialogResult.Cancel; };
@@ -5227,7 +5232,7 @@ namespace MinecraftLauncher
             cbTunnelMode.DropDownStyle = ComboBoxStyle.DropDownList;
             cbTunnelMode.FlatStyle = FlatStyle.Flat;
             cbTunnelMode.BackColor = Pal.Surface;
-            cbTunnelMode.ForeColor = Color.White;
+            cbTunnelMode.ForeColor = Pal.OnSurface;
             Controls.Add(cbTunnelMode);
             ThemedCombo.Attach(cbTunnelMode);
             y += 36;
@@ -5242,7 +5247,7 @@ namespace MinecraftLauncher
             tbKey = new TextBox();
             tbKey.SetBounds(tx, y, tw, 26);
             tbKey.BackColor = Pal.Surface;
-            tbKey.ForeColor = Color.White;
+            tbKey.ForeColor = Pal.OnSurface;
             tbKey.BorderStyle = BorderStyle.FixedSingle;
             tbKey.UseSystemPasswordChar = true;
             tbKey.Text = cfg.FrpKey;
@@ -5269,7 +5274,7 @@ namespace MinecraftLauncher
             cbLanguage.DropDownStyle = ComboBoxStyle.DropDownList;
             cbLanguage.FlatStyle = FlatStyle.Flat;
             cbLanguage.BackColor = Pal.Surface;
-            cbLanguage.ForeColor = Color.White;
+            cbLanguage.ForeColor = Pal.OnSurface;
             Controls.Add(cbLanguage);
             ThemedCombo.Attach(cbLanguage);
             y += 36;
@@ -5303,7 +5308,7 @@ namespace MinecraftLauncher
             var btnProps = new RoundButton();
             btnProps.Text = Txt.BtnPropsText;
             btnProps.BackColor = Pal.Surface;
-            btnProps.ForeColor = Color.White;
+            btnProps.ForeColor = Pal.OnSurface;
             btnProps.SetBounds(bx0, y + 52, bw[0], 38);
             btnProps.Click += (s, e) =>
             {
@@ -5316,7 +5321,7 @@ namespace MinecraftLauncher
             var btnWizard = new RoundButton();
             btnWizard.Text = Txt.BtnWizardText;
             btnWizard.BackColor = Pal.Surface;
-            btnWizard.ForeColor = Color.White;
+            btnWizard.ForeColor = Pal.OnSurface;
             btnWizard.SetBounds(bx1, y + 52, bw[1], 38);
             btnWizard.Click += (s, e) =>
             {
@@ -5336,7 +5341,7 @@ namespace MinecraftLauncher
             var btnSave = new RoundButton();
             btnSave.Primary = true;
             btnSave.Text = Txt.BtnSaveText;
-            btnSave.BackColor = Pal.Green;
+            btnSave.BackColor = Pal.PrimaryFill;
             btnSave.ForeColor = Color.White;
             btnSave.SetBounds(bx2, y + 52, bw[2], 38);
             btnSave.Click += (s, e) => { if (Save()) DialogResult = DialogResult.OK; };
@@ -5345,7 +5350,7 @@ namespace MinecraftLauncher
             var btnCancel = new RoundButton();
             btnCancel.Text = Txt.NoText;
             btnCancel.BackColor = Pal.Surface;
-            btnCancel.ForeColor = Color.White;
+            btnCancel.ForeColor = Pal.OnSurface;
             btnCancel.SetBounds(bx3, y + 52, bw[3], 38);
             btnCancel.Click += (s, e) => { DialogResult = DialogResult.Cancel; };
             Controls.Add(btnCancel);
@@ -5368,7 +5373,7 @@ namespace MinecraftLauncher
             tb = new TextBox();
             tb.SetBounds(tx, y, tw, 26);
             tb.BackColor = Pal.Surface;
-            tb.ForeColor = Color.White;
+            tb.ForeColor = Pal.OnSurface;
             tb.BorderStyle = BorderStyle.FixedSingle;
             tb.Text = value ?? "";
             var tbLocal = tb;
@@ -5444,23 +5449,126 @@ namespace MinecraftLauncher
     // ---------- 设计系统（v5 美化） ----------
     static class Pal
     {
-        public static readonly Color Bg = Color.FromArgb(23, 26, 31);
-        public static readonly Color TitleBar = Color.FromArgb(27, 31, 38);
-        public static readonly Color Card = Color.FromArgb(32, 36, 44);
-        public static readonly Color Inset = Color.FromArgb(20, 23, 28);
-        public static readonly Color InsetBorder = Color.FromArgb(35, 39, 47);
-        public static readonly Color Surface = Color.FromArgb(41, 46, 55);
-        public static readonly Color Border = Color.FromArgb(44, 49, 58);
-        public static readonly Color Text = Color.FromArgb(238, 241, 245);
-        public static readonly Color Sub = Color.FromArgb(154, 165, 177);
-        public static readonly Color Mute = Color.FromArgb(110, 118, 130); // v6.14: lifted (was 94,103,115, only 2.8:1)
-        public static readonly Color Green = Color.FromArgb(59, 165, 93);
-        public static readonly Color Amber = Color.FromArgb(250, 168, 26);
-        public static readonly Color Danger = Color.FromArgb(237, 66, 69);
-        public static readonly Color DangerText = Color.FromArgb(248, 113, 113); // v6.14: small-text danger (>=4.5:1 on card)
-        public static readonly Color AddrGreen = Color.FromArgb(86, 216, 143);
-        public static readonly Color InfoBlue = Color.FromArgb(72, 144, 245);
-        public static readonly Color LogText = Color.FromArgb(203, 210, 219);
+        public static bool Light;
+        public static Color Bg = Color.FromArgb(22, 22, 23);
+        public static Color TitleBar = Color.FromArgb(29, 29, 31);
+        public static Color Card = Color.FromArgb(29, 29, 31);
+        public static Color Inset = Color.FromArgb(22, 22, 23);
+        public static Color InsetBorder = Color.FromArgb(56, 56, 58);
+        public static Color Surface = Color.FromArgb(44, 44, 46);
+        public static Color Border = Color.FromArgb(56, 56, 58);
+        public static Color Text = Color.FromArgb(245, 245, 247);
+        public static Color Sub = Color.FromArgb(161, 161, 166);
+        public static Color Mute = Color.FromArgb(152, 152, 157); // Apple audit r1: 5.5:1 on Card
+        public static Color Green = Color.FromArgb(48, 209, 88);
+        public static Color Amber = Color.FromArgb(255, 214, 10);
+        public static Color Danger = Color.FromArgb(255, 69, 58);
+        public static Color DangerText = Color.FromArgb(255, 105, 97); // v6.14: small-text danger
+        public static Color AddrGreen = Color.FromArgb(48, 209, 88);
+        public static Color InfoBlue = Color.FromArgb(41, 151, 255);
+        public static Color LogText = Color.FromArgb(209, 209, 214);
+        public static Color Accent = Color.FromArgb(41, 151, 255);
+        public static Color PrimaryFill = Color.FromArgb(31, 122, 52);
+        public static Color AccentFill = Color.FromArgb(0, 102, 204);
+        // theme-derived tokens for the hardcoded spots swept outside this class
+        public static Color OnSurface = Color.White;
+        public static Color FieldBg = Color.FromArgb(22, 22, 23);
+        public static Color HoverFill = Color.FromArgb(44, 44, 46);
+        public static Color HoverFill2 = Color.FromArgb(58, 58, 60);
+        public static Color SegThumb = Color.FromArgb(72, 72, 74);
+        public static Color ChkFill = Color.FromArgb(22, 22, 23);
+        public static Color ScrollThumb = Color.FromArgb(72, 72, 74);
+        public static Color ScrollThumbHover = Color.FromArgb(99, 99, 102);
+        public static Color ScrollThumbDrag = Color.FromArgb(142, 142, 147);
+        public static Color InfoSoft = Color.FromArgb(209, 209, 214);
+        public static Color OkText = Color.FromArgb(48, 209, 88);
+        public static Color WarnText = Color.FromArgb(255, 214, 10);
+        public static Color Link = Color.FromArgb(41, 151, 255);
+        public static Color LinkActive = Color.FromArgb(100, 210, 255);
+        public static Color NeutralFill = Color.FromArgb(72, 72, 74);
+        public static Color DisabledFill = Color.FromArgb(58, 58, 60);
+
+        public static void ApplyTheme(bool light)
+        {
+            Light = light;
+            if (!light)
+            {
+                Bg = Color.FromArgb(22, 22, 23);
+                TitleBar = Color.FromArgb(29, 29, 31);
+                Card = Color.FromArgb(29, 29, 31);
+                Inset = Color.FromArgb(22, 22, 23);
+                InsetBorder = Color.FromArgb(56, 56, 58);
+                Surface = Color.FromArgb(44, 44, 46);
+                Border = Color.FromArgb(56, 56, 58);
+                Text = Color.FromArgb(245, 245, 247);
+                Sub = Color.FromArgb(161, 161, 166);
+                Mute = Color.FromArgb(152, 152, 157);
+                Green = Color.FromArgb(48, 209, 88);
+                Amber = Color.FromArgb(255, 214, 10);
+                Danger = Color.FromArgb(255, 69, 58);
+                DangerText = Color.FromArgb(255, 105, 97);
+                AddrGreen = Color.FromArgb(48, 209, 88);
+                InfoBlue = Color.FromArgb(41, 151, 255);
+                LogText = Color.FromArgb(209, 209, 214);
+                Accent = Color.FromArgb(41, 151, 255);
+                PrimaryFill = Color.FromArgb(31, 122, 52);
+                AccentFill = Color.FromArgb(0, 102, 204);
+                OnSurface = Color.White;
+                FieldBg = Color.FromArgb(22, 22, 23);
+                HoverFill = Color.FromArgb(44, 44, 46);
+                HoverFill2 = Color.FromArgb(58, 58, 60);
+                SegThumb = Color.FromArgb(72, 72, 74);
+                ChkFill = Color.FromArgb(22, 22, 23);
+                ScrollThumb = Color.FromArgb(72, 72, 74);
+                ScrollThumbHover = Color.FromArgb(99, 99, 102);
+                ScrollThumbDrag = Color.FromArgb(142, 142, 147);
+                InfoSoft = Color.FromArgb(209, 209, 214);
+                OkText = Color.FromArgb(48, 209, 88);
+                WarnText = Color.FromArgb(255, 214, 10);
+                Link = Color.FromArgb(41, 151, 255);
+                LinkActive = Color.FromArgb(100, 210, 255);
+                NeutralFill = Color.FromArgb(72, 72, 74);
+            }
+            else
+            {
+                Bg = Color.FromArgb(245, 245, 247);
+                TitleBar = Color.FromArgb(255, 255, 255);
+                Card = Color.FromArgb(255, 255, 255);
+                Inset = Color.FromArgb(245, 245, 247);
+                InsetBorder = Color.FromArgb(210, 210, 215);
+                Surface = Color.FromArgb(232, 232, 237);
+                Border = Color.FromArgb(210, 210, 215);
+                Text = Color.FromArgb(29, 29, 31);
+                Sub = Color.FromArgb(81, 81, 84);
+                Mute = Color.FromArgb(110, 110, 115);
+                Green = Color.FromArgb(31, 122, 52);
+                Amber = Color.FromArgb(178, 80, 0);
+                Danger = Color.FromArgb(215, 0, 21);
+                DangerText = Color.FromArgb(215, 0, 21);
+                AddrGreen = Color.FromArgb(31, 122, 52);
+                InfoBlue = Color.FromArgb(0, 102, 204);
+                LogText = Color.FromArgb(51, 51, 51);
+                Accent = Color.FromArgb(0, 102, 204);
+                PrimaryFill = Color.FromArgb(31, 122, 52);
+                AccentFill = Color.FromArgb(0, 102, 204);
+                OnSurface = Color.FromArgb(29, 29, 31);
+                FieldBg = Color.FromArgb(255, 255, 255);
+                HoverFill = Color.FromArgb(232, 232, 237);
+                HoverFill2 = Color.FromArgb(220, 220, 225);
+                SegThumb = Color.FromArgb(255, 255, 255);
+                ChkFill = Color.FromArgb(255, 255, 255);
+                ScrollThumb = Color.FromArgb(199, 199, 204);
+                ScrollThumbHover = Color.FromArgb(174, 174, 178);
+                ScrollThumbDrag = Color.FromArgb(142, 142, 147);
+                InfoSoft = Color.FromArgb(81, 81, 84);
+                OkText = Color.FromArgb(31, 122, 52);
+                WarnText = Color.FromArgb(178, 80, 0);
+                Link = Color.FromArgb(0, 102, 204);
+                LinkActive = Color.FromArgb(0, 80, 160);
+                NeutralFill = Color.FromArgb(210, 210, 215);
+                DisabledFill = Color.FromArgb(232, 232, 237);
+            }
+        }
     }
 
     static class Gfx
@@ -5732,7 +5840,7 @@ namespace MinecraftLauncher
 
     class CardPanel : Panel
     {
-        public int Radius = 12;
+        public int Radius = 14; // design v3 Open Props radius-4
         public Color BackdropColor = Pal.Bg;
         public CardPanel()
         {
@@ -5754,7 +5862,7 @@ namespace MinecraftLauncher
 
     class InsetPanel : Panel
     {
-        public int Radius = 8;
+        public int Radius = 10; // design v3
         public bool FocusGlow = false;
         public Color BackdropColor = Pal.Bg;
         public InsetPanel()
@@ -5770,13 +5878,7 @@ namespace MinecraftLauncher
             using (var path = Gfx.RoundRect(rect, Radius))
             {
                 using (var brush = new SolidBrush(Pal.Inset)) e.Graphics.FillPath(brush, path);
-                using (var pen = new Pen(lit ? Pal.Green : Pal.InsetBorder, 1f)) e.Graphics.DrawPath(pen, path);
-            }
-            if (lit)
-            {
-                var inner = new Rectangle(2, 2, Width - 5, Height - 5);
-                using (var path2 = Gfx.RoundRect(inner, Radius - 2))
-                using (var pen2 = new Pen(Color.FromArgb(45, Pal.Green), 1f)) e.Graphics.DrawPath(pen2, path2);
+                using (var pen = new Pen(lit ? Pal.Accent : Pal.InsetBorder, 1f)) e.Graphics.DrawPath(pen, path);
             }
         }
         protected override void OnPaint(PaintEventArgs e) { }
@@ -5786,7 +5888,7 @@ namespace MinecraftLauncher
     {
         public bool Primary = false;
         public bool DangerHover = false;
-        public int Radius = 8;
+        public int Radius = 10; // design v3
         public Color BackdropColor = Pal.Bg;
         bool _hover = false, _down = false;
         // v6.22.3: 译文自适应缓存（文本/宽度/字号不变时复用测量结果）
@@ -5817,35 +5919,30 @@ namespace MinecraftLauncher
             g.SmoothingMode = SmoothingMode.AntiAlias;
             using (var back = new SolidBrush(BackdropColor)) g.FillRectangle(back, ClientRectangle);
             Color baseCol = BackColor;
-            if (!Enabled) baseCol = Gfx.Mix(baseCol, Pal.Mute, 0.55);
+            if (!Enabled) baseCol = Pal.Light ? Pal.DisabledFill : Gfx.Mix(baseCol, Pal.Mute, 0.55);
             Color fill = baseCol;
             double hAmt = 0;
             if (Enabled)
             {
                 double sh = _shade.Value;
                 hAmt = sh > 0 ? sh : 0;
-                if (sh > 0.001) fill = Gfx.Lighten(baseCol, 0.09 * sh);
+                if (sh > 0.001) fill = (Pal.Light && !Primary) ? Gfx.Darken(baseCol, 0.06 * sh) : Gfx.Lighten(baseCol, 0.09 * sh);
                 else if (sh < -0.001) fill = Gfx.Darken(baseCol, 0.10 * -sh);
             }
             var rect = new Rectangle(0, 0, Width - 1, Height - 1);
             using (var path = Gfx.RoundRect(rect, Radius))
             {
-                Color top = Gfx.Lighten(fill, Primary ? 0.13 : 0.05);
-                using (var br = new LinearGradientBrush(new Rectangle(0, 0, Width, Height), top, fill, LinearGradientMode.Vertical))
-                    g.FillPath(br, path);
-                if (Primary)
+                // Apple audit r1: flat fill, no gradient/specular (prominent = accent bg, buttons.md)
+                using (var br = new SolidBrush(fill)) g.FillPath(br, path);
+                if (!Primary)
                 {
-                    using (var pen = new Pen(Color.FromArgb(70, 255, 255, 255), 1f))
-                        g.DrawLine(pen, Radius + 2, 1, Width - Radius - 2, 1);
-                }
-                else
-                {
-                    Color bc = DangerHover ? Gfx.Mix(Gfx.Lighten(fill, 0.16), Pal.Danger, hAmt) : Gfx.Lighten(fill, 0.16);
+                    Color edge = (Pal.Light && !Primary) ? Gfx.Darken(fill, 0.12) : Gfx.Lighten(fill, 0.16);
+                    Color bc = DangerHover ? Gfx.Mix(edge, Pal.Danger, hAmt) : edge;
                     using (var pen = new Pen(bc, 1f)) g.DrawPath(pen, path);
                 }
             }
             Color tc = ForeColor;
-            if (!Enabled) tc = Gfx.Mix(tc, Pal.Mute, 0.4);
+            if (!Enabled) tc = Pal.Light ? Pal.Sub : Gfx.Mix(tc, Pal.Mute, 0.4);
             if (DangerHover && Enabled && hAmt > 0) tc = Gfx.Mix(tc, Pal.Danger, hAmt);
             if (Enabled && Focused && ShowFocusCues) Gfx.DrawFocusRing(g, new Rectangle(0, 0, Width, Height), Radius, g.DpiX / 96f);
             // v6.22.3: 按译文实测宽度缩字号（下限 7pt），仍放不下才用省略号。
@@ -5882,7 +5979,7 @@ namespace MinecraftLauncher
         readonly AnimFloat _minAmt = new AnimFloat(0);
         readonly AnimFloat _closeAmt = new AnimFloat(0);
         Font _titleFont = new Font("Microsoft YaHei UI", 12f, FontStyle.Bold);
-        Font _verFont = new Font("Microsoft YaHei UI", 8f);
+        Font _verFont = new Font("Microsoft YaHei UI", 9f); // Apple audit r1: was 8pt, below desktop minimum
         public TitleBarPanel()
         {
             SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
@@ -5953,8 +6050,8 @@ namespace MinecraftLauncher
             double ma = _minAmt.Value;
             if (ShowMin && ma > 0.003)
             {
-                Color fill = ma <= 0.6 ? Gfx.Mix(Pal.TitleBar, Color.FromArgb(44, 49, 58), ma / 0.6)
-                                       : Gfx.Mix(Color.FromArgb(44, 49, 58), Color.FromArgb(52, 58, 68), (ma - 0.6) / 0.4);
+                Color fill = ma <= 0.6 ? Gfx.Mix(Pal.TitleBar, Pal.HoverFill, ma / 0.6)
+                                       : Gfx.Mix(Pal.HoverFill, Pal.HoverFill2, (ma - 0.6) / 0.4);
                 using (var b = new SolidBrush(fill)) g.FillRectangle(b, Width - 92 * s, 0, 46 * s, Height);
             }
             if (_icon != null) g.DrawImage(_icon, new RectangleF(12 * s, 11 * s, 18 * s, 18 * s));
@@ -5991,7 +6088,7 @@ namespace MinecraftLauncher
         }
         void DrawGlyph(Graphics g, int cx, int cy, bool isClose, double amt, int half)
         {
-            Color gc = Gfx.Mix(Pal.Sub, Color.White, amt);
+            Color gc = Gfx.Mix(Pal.Sub, (Pal.Light && !isClose) ? Color.Black : Color.White, amt);
             using (var pen = new Pen(gc, 1.6f))
             {
                 if (isClose)
@@ -6007,11 +6104,11 @@ namespace MinecraftLauncher
     class StatusCard : CardPanel
     {
         public string ServerText = Txt.ServerText;
-        public Color ServerColor = Color.FromArgb(94, 103, 115);
+        public Color ServerColor = Pal.Mute;
         public string TunnelText = Txt.TunnelText;
-        public Color TunnelColor = Color.FromArgb(94, 103, 115);
+        public Color TunnelColor = Pal.Mute;
         public string AddrText = Txt.AddrText;
-        public Color AddrColor = Color.FromArgb(94, 103, 115);
+        public Color AddrColor = Pal.Mute;
         public string StateText = "";
         Image _art;
         Font _stateFont = new Font("Microsoft YaHei UI", 9f);
@@ -6134,10 +6231,10 @@ namespace MinecraftLauncher
             if (_hoverIdx >= 0 && _hoverIdx < n && _hoverAmt.Value > 0.003 && Math.Abs(pos - _hoverIdx) > 0.6)
             {
                 int hx0 = segB[_hoverIdx], hx1 = segB[_hoverIdx + 1];
-                using (var b = new SolidBrush(BlendC(Gfx.Mix(Pal.Inset, Color.White, 0.08 * _hoverAmt.Value)))) g.FillRectangle(b, hx0, 0, hx1 - hx0, Height);
+                using (var b = new SolidBrush(BlendC(Gfx.Mix(Pal.Inset, Pal.Light ? Color.Black : Color.White, (Pal.Light ? 0.05 : 0.08) * _hoverAmt.Value)))) g.FillRectangle(b, hx0, 0, hx1 - hx0, Height);
             }
             int tx0 = SegX(segB, pos), tx1 = SegX(segB, pos + 1.0);
-            using (var b = new SolidBrush(BlendC(Color.FromArgb(52, 58, 68)))) g.FillRectangle(b, tx0, 0, tx1 - tx0, Height);
+            using (var b = new SolidBrush(BlendC(Pal.SegThumb))) g.FillRectangle(b, tx0, 0, tx1 - tx0, Height);
             g.Restore(clipState);
             using (var pen = new Pen(BlendC(Pal.Border), 1f))
             using (var p = Gfx.RoundRect(track, trackR)) g.DrawPath(pen, p);
@@ -6376,23 +6473,26 @@ namespace MinecraftLauncher
             if (m.Msg == 0x000F && TextLength == 0 && !Focused && Hint.Length > 0)
             {
                 // v6.22.4: 占位文字按可用宽度缩字号（下限 7pt），仍放不下才省略；
-                // 法/西/德/俄的长占位句不再被词中硬裁。
+                // design v3: 框内垂直居中，行高超过框高时继续缩字号，上下不被切。
                 try
                 {
                     using (var g = Graphics.FromHwnd(Handle))
                     {
                         int avail = Math.Max(1, ClientSize.Width - 8);
                         float fs = TextFit.FitSize(Hint, Font, avail, TextFit.MinSize);
-                        Font hf = Font;
-                        bool own = false;
-                        if (Math.Abs(fs - Font.Size) > 0.01f) { hf = new Font(Font.FontFamily, fs, Font.Style); own = true; }
+                        Font hf = new Font(Font.FontFamily, fs, Font.Style);
+                        while (hf.Size > 6.5f && hf.Height > Height - 2)
+                        {
+                            var nhf = new Font(hf.FontFamily, hf.Size - 0.5f, hf.Style);
+                            hf.Dispose(); hf = nhf;
+                        }
                         try
                         {
-                            var flags = TextFormatFlags.Left | TextFormatFlags.SingleLine;
+                            var flags = TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.SingleLine | TextFormatFlags.NoPadding;
                             if (TextFit.Measure(Hint, hf) > avail) flags |= TextFormatFlags.EndEllipsis;
-                            TextRenderer.DrawText(g, Hint, hf, new Rectangle(4, 3, avail, Math.Max(1, Font.Height + 2)), Pal.Mute, flags);
+                            TextRenderer.DrawText(g, Hint, hf, new Rectangle(4, 0, avail, Height), Pal.Mute, flags);
                         }
-                        finally { if (own) hf.Dispose(); }
+                        finally { hf.Dispose(); }
                     }
                 }
                 catch { }
@@ -6447,8 +6547,8 @@ namespace MinecraftLauncher
             float bs = 14 * sc;
             float by = (Height - bs) / 2f;
             var box = new RectangleF(1, by, bs, bs);
-            Color border = Gfx.Mix(Gfx.Mix(Pal.Border, Pal.Sub, _hovAmt614.Value), Pal.InfoBlue, _chkAmt614.Value); // v6.14
-            Color fill = Gfx.Mix(Color.FromArgb(17, 20, 24), Pal.InfoBlue, _chkAmt614.Value); // v6.14
+            Color border = Gfx.Mix(Gfx.Mix(Pal.Border, Pal.Sub, _hovAmt614.Value), Pal.Accent, _chkAmt614.Value); // v6.14
+            Color fill = Gfx.Mix(Pal.ChkFill, Pal.Accent, _chkAmt614.Value); // v6.14
             if (!Enabled) { border = Pal.Mute; fill = Gfx.Mix(fill, Pal.Mute, 0.4); }
             using (var path = Gfx.RoundRect(Rectangle.Round(box), Math.Max(2, (int)(3 * sc))))
             {
@@ -6506,7 +6606,7 @@ namespace MinecraftLauncher
                 if (sel)
                 {
                     using (var path = Gfx.RoundRect(rc, 5))
-                    using (var b2 = new SolidBrush(Gfx.Mix(lb.BackColor, Pal.InfoBlue, 0.34))) g.FillPath(b2, path);
+                    using (var b2 = new SolidBrush(Gfx.Mix(lb.BackColor, Pal.Accent, 0.34))) g.FillPath(b2, path);
                 }
                 string txt = lb.Items[e.Index] != null ? lb.Items[e.Index].ToString() : "";
                 TextRenderer.DrawText(g, txt, lb.Font, new Rectangle(rc.X + 8, rc.Y, rc.Width - 12, rc.Height), Pal.Text, TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.SingleLine | TextFormatFlags.EndEllipsis);
@@ -6525,7 +6625,7 @@ namespace MinecraftLauncher
             {
                 var g = e.Graphics;
                 bool sel = (e.State & DrawItemState.Selected) == DrawItemState.Selected;
-                Color bg = sel ? Gfx.Mix(cb.BackColor, Pal.InfoBlue, 0.38) : cb.BackColor;
+                Color bg = sel ? Gfx.Mix(cb.BackColor, Pal.Accent, 0.38) : cb.BackColor;
                 using (var b = new SolidBrush(bg)) g.FillRectangle(b, e.Bounds);
                 if (e.Index >= 0 && e.Index < cb.Items.Count)
                 {
@@ -6603,9 +6703,9 @@ namespace MinecraftLauncher
                             if (Math.Abs(fs - Font.Size) > 0.01f) { pf = new Font(Font.FontFamily, fs, Font.Style); own = true; }
                             try
                             {
-                                var flags = TextFormatFlags.Left | TextFormatFlags.SingleLine;
+                                var flags = TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.SingleLine | TextFormatFlags.NoPadding;
                                 if (TextFit.Measure(Placeholder, pf) > avail) flags |= TextFormatFlags.EndEllipsis;
-                                TextRenderer.DrawText(g, Placeholder, pf, new Rectangle(4, 3, avail, Math.Max(1, Font.Height + 2)), Pal.Mute, flags);
+                                TextRenderer.DrawText(g, Placeholder, pf, new Rectangle(4, 2, avail, Font.Height + 4), Pal.Mute, flags);
                             }
                             finally { if (own) pf.Dispose(); }
                         }
@@ -6706,7 +6806,7 @@ namespace MinecraftLauncher
         {
             e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
             var t = ThumbRect();
-            Color c = _drag ? Color.FromArgb(96, 106, 120) : Gfx.Mix(Color.FromArgb(58, 65, 76), Color.FromArgb(78, 86, 99), _hovAmt614.Value); // v6.14
+            Color c = _drag ? Pal.ScrollThumbDrag : Gfx.Mix(Pal.ScrollThumb, Pal.ScrollThumbHover, _hovAmt614.Value); // v6.14
             int rad = Math.Max(1, Math.Min(4, Math.Min(t.Width, t.Height) / 2));
             using (var path = Gfx.RoundRect(t, rad))
             using (var b = new SolidBrush(c)) e.Graphics.FillPath(b, path);
@@ -6898,7 +6998,7 @@ namespace MinecraftLauncher
         {
             var track = new Rectangle(vx, X(y), TrackW(vx), Math.Max(2, X(6)));
             using (var p = Gfx.RoundRect(track, Math.Max(1, X(3))))
-            using (var b = new SolidBrush(Color.FromArgb(41, 46, 55))) g.FillPath(b, p);
+            using (var b = new SolidBrush(Pal.Surface)) g.FillPath(b, p);
             if (frac > 0)
             {
                 int w = Math.Max(X(6), (int)(track.Width * Math.Min(1.0, frac)));
@@ -6914,7 +7014,7 @@ namespace MinecraftLauncher
         void Spark(Graphics g, int y, int vx)
         {
             var rc = new Rectangle(vx, X(y), TrackW(vx), X(10));
-            using (var b = new SolidBrush(Color.FromArgb(41, 46, 55)))
+            using (var b = new SolidBrush(Pal.Surface))
                 g.FillRectangle(b, new Rectangle(rc.X, rc.Bottom - 1, rc.Width, 1));
             var h = SrvMemHist;
             if (h == null || h.Length < 2) return;
@@ -6928,7 +7028,7 @@ namespace MinecraftLauncher
                 float fy = rc.Bottom - 1 - (float)(f * (rc.Height - 2));
                 pts[i] = new PointF(fx, fy);
             }
-            using (var p = new Pen(Color.FromArgb(72, 144, 245), Math.Max(1f, S * 0.9f)))
+            using (var p = new Pen(Pal.InfoBlue, Math.Max(1f, S * 0.9f)))
                 g.DrawLines(p, pts);
         }
         protected override void OnPaint(PaintEventArgs e)
@@ -7066,8 +7166,8 @@ namespace MinecraftLauncher
         readonly List<Rectangle> _rects = new List<Rectangle>();
         readonly List<bool> _isHead = new List<bool>();
         Rectangle _dotRect;
-        static readonly Color SoftText = Color.FromArgb(198, 206, 216);
-        static readonly Color InfoBlue = Color.FromArgb(72, 144, 245);
+        static Color SoftText { get { return Pal.InfoSoft; } }
+        static Color InfoBlue { get { return Pal.InfoBlue; } }
 
         InfoBox(string message, string title, string okText, string cancelText)
         {
@@ -7092,7 +7192,7 @@ namespace MinecraftLauncher
             _ok = new RoundButton();
             _ok.Primary = true;
             _ok.Text = okText;
-            _ok.BackColor = Pal.Green;
+            _ok.BackColor = Pal.PrimaryFill;
             _ok.ForeColor = Color.White;
             _ok.BackdropColor = Pal.Bg;
             _ok.Click += (s, e) => { DialogResult = DialogResult.OK; };
@@ -7110,7 +7210,7 @@ namespace MinecraftLauncher
                 _no = new RoundButton();
                 _no.Text = cancelText;
                 _no.BackColor = Pal.Surface;
-                _no.ForeColor = Color.White;
+                _no.ForeColor = Pal.OnSurface;
                 _no.BackdropColor = Pal.Bg;
                 _no.SetBounds(_ok.Left + okW + 30, 124, noW, 34);
                 _no.Click += (s, e) => { DialogResult = DialogResult.Cancel; };
@@ -7276,13 +7376,13 @@ namespace MinecraftLauncher
             var btnSave = new RoundButton();
             btnSave.Primary = true;
             btnSave.Text = Txt.BtnSaveText;
-            btnSave.BackColor = Pal.Green; btnSave.ForeColor = Color.White; btnSave.BackdropColor = Pal.Bg;
+            btnSave.BackColor = Pal.PrimaryFill; btnSave.ForeColor = Color.White; btnSave.BackdropColor = Pal.Bg;
             btnSave.SetBounds(240, y, 100, 34);
             btnSave.Click += (s2, e2) => { if (SaveProps()) DialogResult = DialogResult.OK; };
             Controls.Add(btnSave);
             var btnCancel = new RoundButton();
             btnCancel.Text = Txt.NoText;
-            btnCancel.BackColor = Pal.Surface; btnCancel.ForeColor = Color.White; btnCancel.BackdropColor = Pal.Bg;
+            btnCancel.BackColor = Pal.Surface; btnCancel.ForeColor = Pal.OnSurface; btnCancel.BackdropColor = Pal.Bg;
             btnCancel.SetBounds(352, y, 100, 34);
             btnCancel.Click += (s2, e2) => { DialogResult = DialogResult.Cancel; };
             Controls.Add(btnCancel);
@@ -7311,7 +7411,7 @@ namespace MinecraftLauncher
             cb.SetBounds(30 + _labelW, y, Math.Max(120, 430 - _labelW), 26);
             cb.DropDownStyle = ComboBoxStyle.DropDownList;
             cb.FlatStyle = FlatStyle.Flat;
-            cb.BackColor = Pal.Surface; cb.ForeColor = Color.White;
+            cb.BackColor = Pal.Surface; cb.ForeColor = Pal.OnSurface;
             cb.Font = new Font("Microsoft YaHei UI", 9f);
             cb.Tag = values;
             int idx = Array.IndexOf(values, cur); cb.SelectedIndex = idx >= 0 ? idx : 0;
@@ -7323,7 +7423,7 @@ namespace MinecraftLauncher
         {
             var t = new TextBox();
             t.SetBounds(30 + _labelW, y, Math.Min(w, Math.Max(80, 430 - _labelW)), 26);
-            t.BackColor = Color.FromArgb(17, 20, 24);
+            t.BackColor = Pal.FieldBg;
             t.ForeColor = Pal.Text;
             t.BorderStyle = BorderStyle.None;
             t.Font = new Font("Microsoft YaHei UI", 9f);
@@ -7418,7 +7518,7 @@ namespace MinecraftLauncher
             Controls.Add(head);
             _lb = new ListBox();
             _lb.SetBounds(20, 38, 196, 196);
-            _lb.BackColor = Color.FromArgb(17, 20, 24);
+            _lb.BackColor = Pal.FieldBg;
             _lb.ForeColor = Pal.Text;
             _lb.BorderStyle = BorderStyle.None;
             _lb.Font = new Font("Microsoft YaHei UI", 9f);
@@ -7446,7 +7546,7 @@ namespace MinecraftLauncher
             close.Text = Txt.CloseText;
             int closeW = Math.Max(100, TextFit.Measure(Txt.CloseText, this.Font) + 26);
             close.SetBounds(440 - closeW, 356, closeW, 32);
-            close.BackColor = Pal.Surface; close.ForeColor = Color.White; close.BackdropColor = Pal.Bg;
+            close.BackColor = Pal.Surface; close.ForeColor = Pal.OnSurface; close.BackdropColor = Pal.Bg;
             close.Font = new Font("Microsoft YaHei UI", 9f);
             close.Click += (s2, e2) => { DialogResult = DialogResult.Cancel; };
             Controls.Add(close);
@@ -7709,7 +7809,7 @@ namespace MinecraftLauncher
         {
             try { ServicePointManager.SecurityProtocol |= SecurityProtocolType.Tls12; } catch { }
             var wc = new WebClient();
-            wc.Headers[HttpRequestHeader.UserAgent] = "MCLauncherApp/6.22.6";
+            wc.Headers[HttpRequestHeader.UserAgent] = "MCLauncherApp/6.22.7";
             wc.Encoding = Encoding.UTF8;
             return wc;
         }
@@ -7922,7 +8022,7 @@ namespace MinecraftLauncher
             cbVersion.SetBounds(tx, 8, 300, 26);
             cbVersion.FlatStyle = FlatStyle.Flat;
             cbVersion.BackColor = Pal.Surface;
-            cbVersion.ForeColor = Color.White;
+            cbVersion.ForeColor = Pal.OnSurface;
             Controls.Add(cbVersion);
             ThemedCombo.Attach(cbVersion);
             // v6.22.3: 提示改为整行换行，不再挤在版本框右侧的 300px 单行里
@@ -7938,14 +8038,14 @@ namespace MinecraftLauncher
             tbDir = new TextBox();
             tbDir.SetBounds(tx, 118, 340, 26);
             tbDir.BackColor = Pal.Surface;
-            tbDir.ForeColor = Color.White;
+            tbDir.ForeColor = Pal.OnSurface;
             tbDir.BorderStyle = BorderStyle.FixedSingle;
             tbDir.Text = string.IsNullOrEmpty(initialDir) ? "D:\\MCServer" : initialDir;
             Controls.Add(tbDir);
             var btnBrowse = new RoundButton();
             btnBrowse.Text = Txt.BtnBrowseText;
             btnBrowse.BackColor = Pal.Surface;
-            btnBrowse.ForeColor = Color.White;
+            btnBrowse.ForeColor = Pal.OnSurface;
             btnBrowse.BackdropColor = Pal.Bg;
             btnBrowse.SetBounds(520, 116, 110, 30);
             btnBrowse.Click += (s, e) =>
@@ -7961,7 +8061,7 @@ namespace MinecraftLauncher
 
             chkEula = new CheckBox();
             chkEula.Text = Txt.ChkEulaText;
-            chkEula.ForeColor = Color.White;
+            chkEula.ForeColor = Pal.OnSurface;
             chkEula.BackColor = Color.Transparent;
             // v6.22.3: 宽度按当前语言实测（原来只有 190/230 两档常量）
             int eulaW = TextFit.Measure(Txt.ChkEulaText, Font) + 30;
@@ -7971,8 +8071,8 @@ namespace MinecraftLauncher
             Controls.Add(chkEula);
             var lnkEula = new LinkLabel();
             lnkEula.Text = Txt.LnkEulaText;
-            lnkEula.LinkColor = Color.FromArgb(120, 180, 255);
-            lnkEula.ActiveLinkColor = Color.FromArgb(160, 200, 255);
+            lnkEula.LinkColor = Pal.Link;
+            lnkEula.ActiveLinkColor = Pal.LinkActive;
             lnkEula.BackColor = Color.Transparent;
             int lnkW = Math.Max(120, TextFit.Measure(Txt.LnkEulaText, Font) + 6);
             lnkEula.SetBounds(tx + eulaW + 8, 158, lnkW, 24);
@@ -8000,14 +8100,14 @@ namespace MinecraftLauncher
             tbLog.ScrollBars = ScrollBars.Vertical;
             tbLog.SetBounds(20, 292, 620, 280);
             tbLog.BackColor = Pal.Surface;
-            tbLog.ForeColor = Color.White;
+            tbLog.ForeColor = Pal.OnSurface;
             tbLog.BorderStyle = BorderStyle.FixedSingle;
             Controls.Add(tbLog);
 
             btnStart = new RoundButton();
             btnStart.Primary = true;
             btnStart.Text = Txt.BtnStartText;
-            btnStart.BackColor = Pal.Green;
+            btnStart.BackColor = Pal.PrimaryFill;
             btnStart.ForeColor = Color.White;
             btnStart.BackdropColor = Pal.Bg;
             btnStart.SetBounds(20, 588, 140, 36);
@@ -8017,7 +8117,7 @@ namespace MinecraftLauncher
             btnCancelDl = new RoundButton();
             btnCancelDl.Text = Txt.NoText;
             btnCancelDl.BackColor = Pal.Surface;
-            btnCancelDl.ForeColor = Color.White;
+            btnCancelDl.ForeColor = Pal.OnSurface;
             btnCancelDl.BackdropColor = Pal.Bg;
             btnCancelDl.SetBounds(172, 588, 100, 36);
             btnCancelDl.Enabled = false;
@@ -8032,7 +8132,7 @@ namespace MinecraftLauncher
             btnClose = new RoundButton();
             btnClose.Text = Txt.CloseText;
             btnClose.BackColor = Pal.Surface;
-            btnClose.ForeColor = Color.White;
+            btnClose.ForeColor = Pal.OnSurface;
             btnClose.BackdropColor = Pal.Bg;
             btnClose.SetBounds(520, 588, 120, 36);
             btnClose.Click += (s, e) => { DialogResult = InstalledOk ? DialogResult.OK : DialogResult.Cancel; };
@@ -8069,7 +8169,7 @@ namespace MinecraftLauncher
         {
             var rb = new RadioButton();
             rb.Text = text;
-            rb.ForeColor = Color.White;
+            rb.ForeColor = Pal.OnSurface;
             rb.BackColor = Color.Transparent;
             rb.SetBounds(x, y, 84, 26);
             Controls.Add(rb);
@@ -8476,6 +8576,10 @@ namespace MinecraftLauncher
 
         // 进程
         private Process _server;
+        // v6.22.7: 探活接管的服务器 pid（非本实例 spawn 的 java）；0 表示无
+        private int _adoptedServerPid = 0;
+        // v6.22.7: 已接管一个在运行的服务器（即使只靠 status-ping 命中、无 pid）
+        private volatile bool _adoptedServerRunning = false;
         // v6.11: backup tab controls + schedule timer
         private InsetPanel backupPanel;
         private RoundButton btnBackupNow, btnRestoreBackup, btnDeleteBackup;
@@ -8824,10 +8928,10 @@ namespace MinecraftLauncher
             // ---- 主按钮 ----
             btnStart = new RoundButton();
             btnStart.Primary = true;
-            btnStart.Radius = 8;
+            btnStart.Radius = 12; // design v3 primary pill-ish
             btnStart.Text = Txt.BtnStartText2;
             btnStart.SetBounds(20, 220, 520, 52);
-            btnStart.BackColor = Pal.Green;
+            btnStart.BackColor = Pal.PrimaryFill;
             btnStart.ForeColor = Color.White;
             btnStart.Font = new Font("Microsoft YaHei UI", 12f, FontStyle.Bold);
             btnStart.Click += (s, e) => StartAll();
@@ -8867,7 +8971,7 @@ namespace MinecraftLauncher
             btnCopy.Text = Txt.BtnCopyText;
             btnCopy.SetBounds(420, 314, 120, 38);
             btnCopy.BackColor = Pal.Surface;
-            btnCopy.ForeColor = Color.White;
+            btnCopy.ForeColor = Pal.OnSurface;
             btnCopy.Font = new Font("Microsoft YaHei UI", 9f);
             btnCopy.Click += (s, e) => CopyAddr();
             Controls.Add(btnCopy);
@@ -8877,7 +8981,7 @@ namespace MinecraftLauncher
             btnPcl2.Text = Txt.BtnPcl2Text;
             btnPcl2.SetBounds(20, 368, 168, 38);
             btnPcl2.BackColor = Pal.Surface;
-            btnPcl2.ForeColor = Color.White;
+            btnPcl2.ForeColor = Pal.OnSurface;
             btnPcl2.Click += (s, e) => OpenPcl2();
             Controls.Add(btnPcl2);
 
@@ -8886,7 +8990,7 @@ namespace MinecraftLauncher
             btnStop.Text = Txt.BtnStopText;
             btnStop.SetBounds(196, 368, 168, 38);
             btnStop.BackColor = Pal.Surface;
-            btnStop.ForeColor = Color.White;
+            btnStop.ForeColor = Pal.OnSurface;
             btnStop.Click += (s, e) =>
             {
                 if (_stopping) return;
@@ -8901,7 +9005,7 @@ namespace MinecraftLauncher
             btnSettings.Text = Txt.SettingsFormInitChrome;
             btnSettings.SetBounds(372, 368, 168, 38);
             btnSettings.BackColor = Pal.Surface;
-            btnSettings.ForeColor = Color.White;
+            btnSettings.ForeColor = Pal.OnSurface;
             btnSettings.Click += (s, e) => OpenSettings();
             Controls.Add(btnSettings);
 
@@ -8937,11 +9041,11 @@ namespace MinecraftLauncher
             logPanel.Controls.Add(logInset);
 
             tbServerLog = MakeLogBox(Txt.BuildUiMakeLogBox);
-            tbServerLog.SetBounds(8, 6, 472, 154);
+            tbServerLog.SetBounds(8, 8, 472, 150);
             logInset.Controls.Add(tbServerLog);
 
             tbTunnelLog = MakeLogBox(Txt.BuildUiMakeLogBox2);
-            tbTunnelLog.SetBounds(8, 6, 472, 154);
+            tbTunnelLog.SetBounds(8, 8, 472, 150);
             tbTunnelLog.Visible = false;
             logInset.Controls.Add(tbTunnelLog);
 
@@ -8971,7 +9075,7 @@ namespace MinecraftLauncher
             tbSearch = new HintTextBox();
             tbSearch.Hint = Txt.Hint2;
             tbSearch.SetBounds(0, 2, 218, 24);
-            tbSearch.BackColor = Color.FromArgb(17, 20, 24);
+            tbSearch.BackColor = Pal.FieldBg;
             tbSearch.ForeColor = Pal.Text;
             tbSearch.BorderStyle = BorderStyle.None;
             tbSearch.Font = new Font("Microsoft YaHei UI", 9f);
@@ -9063,7 +9167,7 @@ namespace MinecraftLauncher
             btnCmdSend.SetBounds(420, 308, 84, 34);
             btnCmdSend.BackColor = Pal.Surface;
             btnCmdSend.BackdropColor = Pal.Card;
-            btnCmdSend.ForeColor = Color.White;
+            btnCmdSend.ForeColor = Pal.OnSurface;
             btnCmdSend.Click += (s, e) => SendServerCommand();
             logPanel.Controls.Add(btnCmdSend);
 
@@ -9083,7 +9187,7 @@ namespace MinecraftLauncher
             btnSparkTps.SetBounds(92, 258, 130, 34);
             btnSparkTps.BackColor = Pal.Surface;
             btnSparkTps.BackdropColor = Pal.Card;
-            btnSparkTps.ForeColor = Color.White;
+            btnSparkTps.ForeColor = Pal.OnSurface;
             btnSparkTps.Enabled = false;
             btnSparkTps.Click += (s, e) => SparkTps();
             logPanel.Controls.Add(btnSparkTps);
@@ -9093,7 +9197,7 @@ namespace MinecraftLauncher
             btnSparkProfile.SetBounds(230, 258, 150, 34);
             btnSparkProfile.BackColor = Pal.Surface;
             btnSparkProfile.BackdropColor = Pal.Card;
-            btnSparkProfile.ForeColor = Color.White;
+            btnSparkProfile.ForeColor = Pal.OnSurface;
             btnSparkProfile.Enabled = false;
             btnSparkProfile.Click += (s, e) => SparkProfileStart();
             logPanel.Controls.Add(btnSparkProfile);
@@ -9105,7 +9209,30 @@ namespace MinecraftLauncher
 
             KeyPreview = true;
             Shown += (s, e) => { if (string.IsNullOrEmpty(_cfg.FrpKey)) { AppendState(Txt.BuildUiAppendState); } };
-            Shown += (s, e) => { if (_cfg.AutoStartServer) { AppendState(Txt.AutoStartAppendState); Delayed(1500, () => StartAll()); } };
+            // v6.22.7: 窗体显示时先探活；已在运行则接管，不再走自启 spawn
+            Shown += (s, e) =>
+            {
+                if (ProcAlive(_server)) return;
+                int probePid = 0;
+                bool running = false;
+                try { running = IsServerAlreadyRunning(out probePid); } catch { }
+                if (running)
+                {
+                    _adoptedServerPid = probePid;
+                    _adoptedServerRunning = true;
+                    btnStart.BackColor = Pal.PrimaryFill;
+                    btnStart.Text = Txt.BtnStartText3;
+                    RefreshStatus();
+                }
+            };
+            Shown += (s, e) =>
+            {
+                if (!_cfg.AutoStartServer) return;
+                // v6.22.7: 已接管运行中的服务器，跳过 spawn，但仍按原路径启动隧道
+                if (_adoptedServerRunning) { Delayed(1500, () => { try { StartTunnel(); } catch { } }); return; }
+                AppendState(Txt.AutoStartAppendState);
+                Delayed(1500, () => StartAll());
+            };
             Shown += (s, e) => { BeginInvoke(new Action(() => { try { OfferWizardIfNeeded(); } catch { } })); };
             // v6.6 trial: one full repaint right after the first frame settles,
             // to normalize any first-paint edge rasterization (QA measures it).
@@ -9257,8 +9384,8 @@ namespace MinecraftLauncher
             if (srv)
             {
                 logInset.SetBounds(D(16), D(86), D(488), D(166));
-                tbServerLog.SetBounds(D(8), D(6), D(472), D(154));
-                tbTunnelLog.SetBounds(D(8), D(6), D(472), D(154));
+                tbServerLog.SetBounds(D(8), D(8), D(472), D(150));
+                tbTunnelLog.SetBounds(D(8), D(8), D(472), D(150));
                 sbSrvV.SetBounds(D(472), D(6), D(8), D(146)); sbSrvH.SetBounds(D(8), D(152), D(464), D(8));
                 sbTunV.SetBounds(D(472), D(6), D(8), D(146)); sbTunH.SetBounds(D(8), D(152), D(464), D(8));
                 if (btnJumpBottom != null) btnJumpBottom.SetBounds(D(474) - btnJumpBottom.Width, D(120), btnJumpBottom.Width, D(26));
@@ -9266,8 +9393,8 @@ namespace MinecraftLauncher
             else
             {
                 logInset.SetBounds(D(16), D(52), D(488), D(200));
-                tbServerLog.SetBounds(D(8), D(6), D(472), D(188));
-                tbTunnelLog.SetBounds(D(8), D(6), D(472), D(188));
+                tbServerLog.SetBounds(D(8), D(8), D(472), D(184));
+                tbTunnelLog.SetBounds(D(8), D(8), D(472), D(184));
                 sbSrvV.SetBounds(D(472), D(6), D(8), D(180)); sbSrvH.SetBounds(D(8), D(186), D(464), D(8));
                 sbTunV.SetBounds(D(472), D(6), D(8), D(180)); sbTunH.SetBounds(D(8), D(186), D(464), D(8));
                 if (btnJumpBottom != null) btnJumpBottom.SetBounds(D(474) - btnJumpBottom.Width, D(154), btnJumpBottom.Width, D(26));
@@ -9471,7 +9598,7 @@ namespace MinecraftLauncher
                     {
                         _server.Refresh();
                         statsPanel.SrvState = Txt.SrvState2 + FmtDur(now - _server.StartTime);
-                        statsPanel.SrvStateColor = Color.FromArgb(64, 199, 116);
+                        statsPanel.SrvStateColor = Pal.OkText;
                         long ws = _server.WorkingSet64;
                         statsPanel.SrvMem = FmtBytes(ws);
                         int xmx = XmxMb();
@@ -10242,7 +10369,7 @@ namespace MinecraftLauncher
         {
             var t = new TextBox();
             t.SetBounds(x, y, w, 24);
-            t.BackColor = Color.FromArgb(17, 20, 24);
+            t.BackColor = Pal.FieldBg;
             t.ForeColor = Pal.Text;
             t.BorderStyle = BorderStyle.None;
             t.Font = new Font("Microsoft YaHei UI", 9f);
@@ -10286,7 +10413,7 @@ namespace MinecraftLauncher
             backupPanel.Controls.Add(lblBackupState);
             backupList = new ListBox();
             backupList.SetBounds(16, 62, 456, 74);
-            backupList.BackColor = Color.FromArgb(17, 20, 24);
+            backupList.BackColor = Pal.FieldBg;
             backupList.ForeColor = Pal.Text;
             backupList.BorderStyle = BorderStyle.None;
             backupList.Font = new Font("Microsoft YaHei UI", 9f);
@@ -10499,30 +10626,32 @@ namespace MinecraftLauncher
 
         void RefreshStatus()
         {
-            bool sRun = ProcAlive(_server);
-            bool sDone = sRun && _serverDone;
+            bool adopted = _adoptedServerRunning && (_adoptedServerPid <= 0 || IsPidAlive(_adoptedServerPid));
+            if (!adopted && _adoptedServerRunning && _adoptedServerPid > 0) { _adoptedServerRunning = false; _adoptedServerPid = 0; }
+            bool sRun = ProcAlive(_server) || adopted;
+            bool sDone = (ProcAlive(_server) && _serverDone) || adopted;
             // 服务端灯
             if (statusCard != null)
             {
-                if (sRun && sDone) { statusCard.ServerText = Txt.ServerText2; statusCard.ServerColor = Color.FromArgb(64, 199, 116); }
-                else if (sRun) { statusCard.ServerText = Txt.ServerText3; statusCard.ServerColor = Color.FromArgb(250, 168, 26); }
-                else { statusCard.ServerText = Txt.ServerText; statusCard.ServerColor = Color.FromArgb(94, 103, 115); }
+                if (sRun && sDone) { statusCard.ServerText = Txt.ServerText2; statusCard.ServerColor = Pal.OkText; }
+                else if (sRun) { statusCard.ServerText = Txt.ServerText3; statusCard.ServerColor = Pal.WarnText; }
+                else { statusCard.ServerText = Txt.ServerText; statusCard.ServerColor = Pal.Mute; }
             }
 
             bool tRun = ProcAlive(_frpc) || ProcAlive(_frpcVoice);
             if (statusCard != null)
             {
-                if (tRun && _tunnelUp) { statusCard.TunnelText = Txt.TunnelText2; statusCard.TunnelColor = Color.FromArgb(64, 199, 116); }
-                else if (tRun) { statusCard.TunnelText = Txt.TunnelText3; statusCard.TunnelColor = Color.FromArgb(250, 168, 26); }
-                else { statusCard.TunnelText = Txt.TunnelText; statusCard.TunnelColor = Color.FromArgb(94, 103, 115); }
+                if (tRun && _tunnelUp) { statusCard.TunnelText = Txt.TunnelText2; statusCard.TunnelColor = Pal.OkText; }
+                else if (tRun) { statusCard.TunnelText = Txt.TunnelText3; statusCard.TunnelColor = Pal.WarnText; }
+                else { statusCard.TunnelText = Txt.TunnelText; statusCard.TunnelColor = Pal.Mute; }
             }
 
             bool gameUp = ProcAlive(_frpc) && _tunnelUp;
             if (statusCard != null)
             {
-                if (string.IsNullOrEmpty(_cfg.PublicAddr)) { statusCard.AddrText = Txt.AddrText; statusCard.AddrColor = Color.FromArgb(94, 103, 115); }
-                else if (gameUp) { statusCard.AddrText = Txt.AddrText2; statusCard.AddrColor = Color.FromArgb(64, 199, 116); }
-                else { statusCard.AddrText = Txt.AddrText3; statusCard.AddrColor = Color.FromArgb(154, 165, 177); }
+                if (string.IsNullOrEmpty(_cfg.PublicAddr)) { statusCard.AddrText = Txt.AddrText; statusCard.AddrColor = Pal.Mute; }
+                else if (gameUp) { statusCard.AddrText = Txt.AddrText2; statusCard.AddrColor = Pal.OkText; }
+                else { statusCard.AddrText = Txt.AddrText3; statusCard.AddrColor = Pal.Mute; }
                 statusCard.SetPulse(0, sRun && !sDone);
                 statusCard.SetPulse(1, tRun && !_tunnelUp);
                 statusCard.Invalidate();
@@ -10651,6 +10780,234 @@ namespace MinecraftLauncher
             catch { return true; }
         }
 
+        // ---------- v6.22.7: 服务器探活 ----------
+        // 在启动任何新实例前先探活：WMI 找 java.exe 且命令行含 server.jar，
+        // 或对 127.0.0.1:25565 做一次 Minecraft status ping。全程超时 <=1.5s，
+        // 异常全部吞掉；命中时输出 pid 并走 AppendState 记日志。
+        bool IsServerAlreadyRunning(out int pid)
+        {
+            pid = 0;
+            int start = Environment.TickCount;
+            // WMI 查询放后台线程并限时等待，保证整次探活 <= 1.5 秒
+            int wmiPid = 0;
+            try
+            {
+                var th = new Thread(() => { try { wmiPid = FindServerJavaPid(); } catch { } });
+                th.IsBackground = true;
+                th.Start();
+                th.Join(800);
+            }
+            catch { }
+            if (wmiPid > 0)
+            {
+                pid = wmiPid;
+                AppendState(Txt.StartAllAppendState + " (WMI pid " + wmiPid + ")");
+                AppendServerLog(Txt.StartAllAppendState + " (WMI pid " + wmiPid + ")");
+                return true;
+            }
+            try
+            {
+                int remain = 1500 - (Environment.TickCount - start);
+                if (remain < 200) remain = 200;
+                if (StatusPing(remain))
+                {
+                    // status-ping 命中：尝试用端口监听者补出 pid（供接管停服用）
+                    int owner = FindPortOwnerPid(25565);
+                    if (owner > 0 && IsJavaPid(owner)) pid = owner;
+                    AppendState(Txt.StartAllAppendState + " (status-ping" + (pid > 0 ? " pid " + pid : "") + ")");
+                    AppendServerLog(Txt.StartAllAppendState + " (status-ping" + (pid > 0 ? " pid " + pid : "") + ")");
+                    return true;
+                }
+            }
+            catch { }
+            try { AppendState("探活结果：服务器未运行 (WMI/status-ping 均未命中)"); AppendServerLog("探活结果：服务器未运行 (WMI/status-ping 均未命中)"); } catch { }
+            return false;
+        }
+
+        // 用 GetExtendedTcpTable 找监听 25565 的进程 pid（IPv4 LISTEN）。
+        int FindPortOwnerPid(int port)
+        {
+            IntPtr buf = IntPtr.Zero;
+            try
+            {
+                int size = 0;
+                GetExtendedTcpTable(IntPtr.Zero, ref size, false, 2, 5, 0);
+                if (size <= 0) return 0;
+                buf = System.Runtime.InteropServices.Marshal.AllocHGlobal(size);
+                if (GetExtendedTcpTable(buf, ref size, false, 2, 5, 0) != 0) return 0;
+                int n = System.Runtime.InteropServices.Marshal.ReadInt32(buf);
+                long basePtr = buf.ToInt64() + 4;
+                for (int i = 0; i < n; i++)
+                {
+                    long row = basePtr + (long)i * 24;
+                    int state = System.Runtime.InteropServices.Marshal.ReadInt32((IntPtr)(row + 0));
+                    int lportRaw = System.Runtime.InteropServices.Marshal.ReadInt32((IntPtr)(row + 8));
+                    int opid = System.Runtime.InteropServices.Marshal.ReadInt32((IntPtr)(row + 20));
+                    int lport = ((lportRaw & 0xFF) << 8) | ((lportRaw >> 8) & 0xFF);
+                    if (lport == port && state == 2) return opid; // LISTEN
+                }
+            }
+            catch { }
+            finally { if (buf != IntPtr.Zero) System.Runtime.InteropServices.Marshal.FreeHGlobal(buf); }
+            return 0;
+        }
+
+        static bool IsJavaPid(int pid)
+        {
+            try { using (var p = Process.GetProcessById(pid)) { return p.ProcessName.IndexOf("java", StringComparison.OrdinalIgnoreCase) >= 0; } }
+            catch { return false; }
+        }
+
+        // 用 WMI 查 java.exe 且 CommandLine 含 server.jar 的进程，返回第一个 pid。
+        int FindServerJavaPid()
+        {
+            try
+            {
+                using (var searcher = new ManagementObjectSearcher(
+                    "SELECT ProcessId, CommandLine FROM Win32_Process WHERE Name = 'java.exe'"))
+                {
+                    foreach (ManagementObject mo in searcher.Get())
+                    {
+                        try
+                        {
+                            object cmd = mo["CommandLine"];
+                            string line = cmd != null ? cmd.ToString() : "";
+                            if (line.IndexOf("server.jar", StringComparison.OrdinalIgnoreCase) >= 0)
+                            {
+                                object p = mo["ProcessId"];
+                                if (p != null) return Convert.ToInt32(p);
+                            }
+                        }
+                        catch { }
+                        finally { try { mo.Dispose(); } catch { } }
+                    }
+                }
+            }
+            catch { }
+            return 0;
+        }
+
+        // 一次 Minecraft status ping：握手 + status request + 读响应。
+        bool StatusPing(int timeoutMs)
+        {
+            try
+            {
+                int deadline = Environment.TickCount + Math.Max(200, timeoutMs);
+                using (var tcp = new System.Net.Sockets.TcpClient())
+                {
+                    var ar = tcp.BeginConnect("127.0.0.1", 25565, null, null);
+                    int left = deadline - Environment.TickCount;
+                    if (left <= 0 || !ar.AsyncWaitHandle.WaitOne(left)) { try { tcp.Close(); } catch { } return false; }
+                    try { tcp.EndConnect(ar); } catch { return false; }
+
+                    var ns = tcp.GetStream();
+                    tcp.ReceiveTimeout = Math.Max(200, deadline - Environment.TickCount);
+                    tcp.SendTimeout = Math.Max(200, deadline - Environment.TickCount);
+
+                    // handshake: protocol=-1, addr=127.0.0.1, port=25565, nextState=1
+                    byte[] host = Encoding.UTF8.GetBytes("127.0.0.1");
+                    using (var ms = new MemoryStream())
+                    {
+                        WriteVarInt(ms, 0x00);            // packet id
+                        WriteVarInt(ms, unchecked((int)0xFFFFFFFF)); // protocol version -1
+                        WriteVarInt(ms, host.Length); ms.Write(host, 0, host.Length);
+                        ms.WriteByte(0x63); ms.WriteByte(0xDD); // port 25565 big-endian
+                        WriteVarInt(ms, 1);               // next state: status
+                        WritePacket(ns, ms.ToArray());
+                    }
+                    using (var ms = new MemoryStream())
+                    {
+                        WriteVarInt(ms, 0x00);            // status request
+                        WritePacket(ns, ms.ToArray());
+                    }
+
+                    // read status response packet length + id; any well-formed reply counts
+                    int len = ReadVarInt(ns);
+                    if (len <= 0 || len > 32767) return false;
+                    int id = ReadVarInt(ns);
+                    return id == 0x00;
+                }
+            }
+            catch { return false; }
+        }
+
+        static void WriteVarInt(Stream s, int value)
+        {
+            uint v = unchecked((uint)value);
+            do
+            {
+                byte b = (byte)(v & 0x7F);
+                v >>= 7;
+                if (v != 0) b |= 0x80;
+                s.WriteByte(b);
+            } while (v != 0);
+        }
+
+        static int ReadVarInt(Stream s)
+        {
+            int result = 0, shift = 0;
+            while (shift < 35)
+            {
+                int b = s.ReadByte();
+                if (b < 0) throw new EndOfStreamException();
+                result |= (b & 0x7F) << shift;
+                if ((b & 0x80) == 0) return result;
+                shift += 7;
+            }
+            throw new InvalidDataException();
+        }
+
+        static void WritePacket(Stream s, byte[] payload)
+        {
+            using (var ms = new MemoryStream())
+            {
+                WriteVarInt(ms, payload.Length);
+                ms.Write(payload, 0, payload.Length);
+                byte[] buf = ms.ToArray();
+                s.Write(buf, 0, buf.Length);
+                s.Flush();
+            }
+        }
+
+        // 接管服务器：控制台 Ctrl+C 优雅停服，绝不 Process.Kill。
+        // 返回 true 表示信号已发出且进程已退出；signalSent 表示是否成功附加并发出 Ctrl+C。
+        bool StopAdoptedServer(out bool signalSent)
+        {
+            signalSent = false;
+            int pid = _adoptedServerPid;
+            if (pid <= 0) return false;
+            try
+            {
+                SetConsoleCtrlHandler(IntPtr.Zero, true);
+                if (!AttachConsole((uint)pid))
+                {
+                    AppendState("接管停服失败：AttachConsole 无法附加到服务器进程 (pid " + pid + ")");
+                    AppendServerLog("接管停服失败：AttachConsole 无法附加到服务器进程 (pid " + pid + ")");
+                    return false;
+                }
+                signalSent = GenerateConsoleCtrlEvent(0, 0);
+                FreeConsole();
+                if (!signalSent) return false;
+            }
+            catch
+            {
+                try { FreeConsole(); } catch { }
+                return false;
+            }
+
+            int waited = 0;
+            while (waited <= 30 && IsPidAlive(pid)) { Thread.Sleep(1000); waited++; }
+            bool exited = !IsPidAlive(pid);
+            if (exited) _adoptedServerPid = 0;
+            return exited;
+        }
+
+        static bool IsPidAlive(int pid)
+        {
+            try { using (var p = Process.GetProcessById(pid)) { return !p.HasExited; } }
+            catch { return false; }
+        }
+
         // ---------- 一键启动 ----------
         // ---------- v6.20: 首次设置向导入口 ----------
         bool _wizardOffered = false;
@@ -10723,12 +11080,39 @@ namespace MinecraftLauncher
         void StartAll()
         {
             if (_starting) return;
-            if (ProcAlive(_server) && _serverDone) { AppendState(Txt.StartAllAppendState); btnStart.Text = Txt.BtnStartText3; btnStart.BackColor = Color.FromArgb(71, 77, 88); RefreshStatus(); return; }
+            if (ProcAlive(_server) && _serverDone) { AppendState(Txt.StartAllAppendState); btnStart.Text = Txt.BtnStartText3; btnStart.BackColor = Pal.NeutralFill; btnStart.ForeColor = Pal.OnSurface; RefreshStatus(); return; }
+
+            // v6.22.7: 启动前探活，已在运行则接管、不重复 spawn
+            if (!ProcAlive(_server))
+            {
+                // 之前已接管、且该 pid 仍存活：直接视为运行中（无 pid 则重新探活）
+                if (_adoptedServerRunning && _adoptedServerPid > 0 && IsPidAlive(_adoptedServerPid))
+                {
+                    AppendState(Txt.StartAllAppendState);
+                    Ui(() => { btnStart.BackColor = Pal.PrimaryFill; btnStart.Text = Txt.BtnStartText3; RefreshStatus(); });
+                    try { StartTunnel(); } catch { }
+                    return;
+                }
+                _adoptedServerRunning = false;
+                _adoptedServerPid = 0;
+                int probePid = 0;
+                bool running = false;
+                try { running = IsServerAlreadyRunning(out probePid); } catch { }
+                if (running)
+                {
+                    _adoptedServerPid = probePid;
+                    _adoptedServerRunning = true;
+                    AppendState(Txt.StartAllAppendState);
+                    Ui(() => { btnStart.BackColor = Pal.PrimaryFill; btnStart.Text = Txt.BtnStartText3; RefreshStatus(); });
+                    try { StartTunnel(); } catch { }
+                    return;
+                }
+            }
 
             _starting = true;
             btnStart.Enabled = false;
             btnStart.Text = Txt.BtnStartText4;
-            btnStart.BackColor = Color.FromArgb(72, 144, 245);
+            btnStart.BackColor = Pal.AccentFill; btnStart.ForeColor = Color.White;
             Thread t = new Thread(() => DoStart());
             t.IsBackground = true;
             t.Start();
@@ -10815,7 +11199,7 @@ namespace MinecraftLauncher
                 }
                 if (!_serverDone) { FailState(Txt.DoStartFailState10); return; }
 
-                Ui(() => { btnStart.BackColor = Color.FromArgb(59, 165, 93); btnStart.Text = Txt.BtnStartText3; RefreshStatus(); });
+                Ui(() => { btnStart.BackColor = Pal.PrimaryFill; btnStart.ForeColor = Color.White; btnStart.Text = Txt.BtnStartText3; RefreshStatus(); });
 
                 // 4. 启动隧道
                 StartTunnel();
@@ -10823,11 +11207,11 @@ namespace MinecraftLauncher
                 // 5. 全成功
                 if (_tunnelUp && !string.IsNullOrEmpty(_cfg.PublicAddr))
                 {
-                    Ui(() => { btnStart.BackColor = Color.FromArgb(71, 77, 88); AppendState(Txt.DoStartAppendState4); });
+                    Ui(() => { btnStart.BackColor = Pal.NeutralFill; btnStart.ForeColor = Pal.OnSurface; AppendState(Txt.DoStartAppendState4); });
                 }
                 else
                 {
-                    Ui(() => { btnStart.Text = Txt.BtnStartText2; btnStart.BackColor = Color.FromArgb(59, 165, 93); });
+                    Ui(() => { btnStart.Text = Txt.BtnStartText2; btnStart.BackColor = Pal.PrimaryFill; btnStart.ForeColor = Color.White; });
                 }
             }
             catch (Exception ex)
@@ -11061,7 +11445,7 @@ namespace MinecraftLauncher
                 AppendState(msg);
                 InfoBox.Show(msg, Txt.OnHandleCreatedStr);
                 if (statusCard != null) { statusCard.ServerText = Txt.ServerText4; statusCard.ServerColor = Color.Red; statusCard.TunnelText = Txt.TunnelText4; statusCard.TunnelColor = Color.Red; statusCard.SetPulse(0, false); statusCard.SetPulse(1, false); statusCard.Invalidate(); }
-                btnStart.Text = Txt.BtnStartText2; btnStart.BackColor = Color.FromArgb(59, 165, 93);
+                btnStart.Text = Txt.BtnStartText2; btnStart.BackColor = Pal.PrimaryFill; btnStart.ForeColor = Color.White;
             });
         }
 
@@ -11069,6 +11453,32 @@ namespace MinecraftLauncher
         void SafeStop()
         {
             _stoppingIntentional = true;
+            // v6.22.7: 接管服务器（非本实例 spawn）用控制台 Ctrl+C 优雅停服
+            if (!ProcAlive(_server) && _adoptedServerRunning)
+            {
+                if (_adoptedServerPid > 0 && IsPidAlive(_adoptedServerPid))
+                {
+                    Ui(() => { btnStop.Enabled = false; });
+                    AppendState(Txt.SafeStopAppendState2);
+                    bool ok = false, sent = false;
+                    try { ok = StopAdoptedServer(out sent); } catch { }
+                    if (ok) { _adoptedServerRunning = false; _adoptedServerPid = 0; }
+                    KillFrpc();
+                    Ui(() =>
+                    {
+                        if (ok) { btnStart.Text = Txt.BtnStartText2; btnStart.BackColor = Pal.PrimaryFill; }
+                        btnStop.Enabled = true;
+                        RefreshStatus();
+                        if (ok) AppendState(Txt.SafeStopAppendState3);
+                        else if (!sent) { AppendState("接管停服失败：无法发送控制台 Ctrl+C，服务器仍在运行（未强杀）"); AppendServerLog("接管停服失败：无法发送控制台 Ctrl+C，服务器仍在运行（未强杀）"); }
+                        else { AppendState("已发送停服信号，但服务器在 30 秒内未退出"); AppendServerLog("已发送停服信号，但服务器在 30 秒内未退出"); }
+                    });
+                    return;
+                }
+                // 仅靠 status-ping 命中、没有可附加的 pid：不强杀，仅报错并停止操作
+                Ui(() => { AppendState("接管停服失败：探活仅命中 status-ping，未取得服务器 pid，无法发送控制台 Ctrl+C（未强杀）"); AppendServerLog("接管停服失败：探活仅命中 status-ping，未取得服务器 pid，无法发送控制台 Ctrl+C（未强杀）"); RefreshStatus(); });
+                return;
+            }
             if (!ProcAlive(_server))
             {
                 KillFrpc();
@@ -11115,8 +11525,18 @@ namespace MinecraftLauncher
 
             KillFrpc();
             bool serverGone = !ProcAlive(_server);
-            Ui(() => { btnStart.Text = Txt.BtnStartText2; btnStart.BackColor = Color.FromArgb(59, 165, 93); btnStop.Enabled = true; RefreshStatus(); if (serverGone) AppendState(Txt.SafeStopAppendState6); });
+                Ui(() => { btnStart.Text = Txt.BtnStartText2; btnStart.BackColor = Pal.PrimaryFill; btnStart.ForeColor = Color.White; btnStop.Enabled = true; RefreshStatus(); if (serverGone) AppendState(Txt.SafeStopAppendState6); });
         }
+
+        // v6.22.7: 接管服务器的控制台信号停服（P/Invoke）
+        [System.Runtime.InteropServices.DllImport("kernel32.dll", SetLastError = true)]
+        static extern bool AttachConsole(uint dwProcessId);
+        [System.Runtime.InteropServices.DllImport("kernel32.dll", SetLastError = true)]
+        static extern bool FreeConsole();
+        [System.Runtime.InteropServices.DllImport("kernel32.dll", SetLastError = true)]
+        static extern bool GenerateConsoleCtrlEvent(uint dwCtrlEvent, uint dwProcessGroupId);
+        [System.Runtime.InteropServices.DllImport("kernel32.dll", SetLastError = true)]
+        static extern bool SetConsoleCtrlHandler(IntPtr handler, bool add);
 
         // HasExited throws on a Process that was constructed but whose
         // Start() failed (no associated process). Never read it raw on
@@ -11148,7 +11568,7 @@ namespace MinecraftLauncher
                 _animClock.Stop();
             }
             try { if (WindowState == FormWindowState.Normal) { _cfg.WinX = Location.X; _cfg.WinY = Location.Y; _cfg.Save(); } } catch { }
-            bool serverRunning = ProcAlive(_server);
+            bool serverRunning = ProcAlive(_server) || (_adoptedServerRunning && (_adoptedServerPid <= 0 || IsPidAlive(_adoptedServerPid)));
             bool frpcRunning = ProcAlive(_frpc) || ProcAlive(_frpcVoice);
             if (serverRunning || frpcRunning)
             {
@@ -11162,6 +11582,7 @@ namespace MinecraftLauncher
                         try { if (ProcAlive(_server)) { _server.StandardInput.WriteLine("stop"); _server.StandardInput.Flush(); } } catch { }
                         int waited = 0;
                         while (ProcAlive(_server) && waited <= 60) { Thread.Sleep(1000); waited++; }
+                        if (!ProcAlive(_server) && _adoptedServerRunning && _adoptedServerPid > 0 && IsPidAlive(_adoptedServerPid)) { try { bool _s; StopAdoptedServer(out _s); } catch { } }
                         KillFrpc();
                         e.Cancel = false;
                     }
